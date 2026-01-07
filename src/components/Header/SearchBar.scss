@@ -1,0 +1,110 @@
+.search-bar {
+  position: absolute;
+  width: 464px;
+  height: 45px;
+  top: 10px;
+  left: 367px;
+  opacity: 1;
+  background: #ffffff;
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+
+  &__input {
+    width: 279px;
+    height: 21px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #333333;
+
+    &::placeholder {
+      color: #666666;
+    }
+  }
+
+  &__icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+  // Mobile - hide search bar
+  @media (max-width: 767px) {
+    display: none;
+  }
+
+  // Tablet
+  @media (min-width: 768px) and (max-width: 1023px) {
+    width: 280px;
+    height: 40px;
+    top: 10px;
+    left: 300px;
+
+    &__input {
+      width: 180px;
+      font-size: 13px;
+    }
+
+    &__icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  // Small laptop
+  @media (min-width: 1024px) and (max-width: 1439px) {
+    width: 350px;
+    height: 42px;
+    top: 11px;
+    left: 330px;
+
+    &__input {
+      width: 220px;
+      font-size: 13px;
+    }
+
+    &__icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  // Desktop
+  @media (min-width: 1440px) and (max-width: 1919px) {
+    width: 420px;
+    height: 44px;
+    top: 10px;
+    left: 360px;
+
+    &__input {
+      width: 260px;
+      font-size: 14px;
+    }
+  }
+
+  // Ultra-wide
+  @media (min-width: 2560px) {
+    width: 600px;
+    height: 50px;
+    top: 15px;
+    left: 450px;
+
+    &__input {
+      width: 400px;
+      font-size: 16px;
+    }
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}

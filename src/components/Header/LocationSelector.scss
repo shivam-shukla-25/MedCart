@@ -1,0 +1,122 @@
+.location-selector {
+  &__label {
+    position: absolute;
+    width: 74px;
+    height: 21px;
+    top: 11px;
+    left: 185px;
+    opacity: 1;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: #666666;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  &__value {
+    position: absolute;
+    width: 129px;
+    height: 21px;
+    top: 32px;
+    left: 185px;
+    opacity: 1;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: #000000;
+    margin: 0;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  &__chevron {
+    position: absolute;
+    width: 21px;
+    height: 21px;
+    top: 32px;
+    left: 322px;
+    opacity: 1;
+    cursor: pointer;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  // Mobile - hide location selector
+  @media (max-width: 767px) {
+    display: none;
+
+    &__label,
+    &__value,
+    &__chevron {
+      display: none;
+    }
+  }
+
+  // Tablet
+  @media (min-width: 768px) and (max-width: 1023px) {
+    &__label {
+      top: 10px;
+      left: 150px;
+      font-size: 12px;
+    }
+
+    &__value {
+      top: 28px;
+      left: 150px;
+      font-size: 12px;
+    }
+
+    &__chevron {
+      top: 28px;
+      left: 260px;
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  // Small laptop
+  @media (min-width: 1024px) and (max-width: 1439px) {
+    &__label {
+      top: 12px;
+      left: 165px;
+      font-size: 13px;
+    }
+
+    &__value {
+      top: 32px;
+      left: 165px;
+      font-size: 13px;
+    }
+
+    &__chevron {
+      top: 32px;
+      left: 290px;
+    }
+  }
+
+  // Ultra-wide
+  @media (min-width: 2560px) {
+    &__label {
+      top: 15px;
+      left: 220px;
+      font-size: 16px;
+    }
+
+    &__value {
+      top: 40px;
+      left: 220px;
+      font-size: 16px;
+    }
+
+    &__chevron {
+      top: 40px;
+      left: 380px;
+    }
+  }
+}

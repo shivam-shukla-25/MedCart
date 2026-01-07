@@ -1,0 +1,90 @@
+.action-buttons {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  padding: 0;
+
+  &__btn {
+    flex: 1;
+    height: 45px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: normal;
+    text-align: center;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &--outline {
+      flex: 1;
+      height: 45px;
+      border-radius: 8px;
+      opacity: 1;
+      background: #ffffff;
+      border: 1px solid #60096A;
+      color: #710b7c;
+    }
+
+    &--primary {
+      flex: 1;
+      height: 45px;
+      border-radius: 8px;
+      opacity: 1;
+      background: linear-gradient(90deg, #6E0B78 0%, #B311C5 100%);
+      border: none;
+      color: #ffffff;
+    }
+  }
+
+  // Mobile
+  @media (max-width: 767px) {
+    gap: 12px;
+
+    &__btn {
+      height: 42px;
+      font-size: 13px;
+      border-radius: 6px;
+
+      &--outline,
+      &--primary {
+        height: 42px;
+        border-radius: 6px;
+      }
+    }
+  }
+
+  // Tablet
+  @media (min-width: 768px) and (max-width: 1023px) {
+    gap: 14px;
+
+    &__btn {
+      height: 44px;
+      font-size: 13px;
+
+      &--outline,
+      &--primary {
+        height: 44px;
+      }
+    }
+  }
+
+  // Ultra-wide
+  @media (min-width: 2560px) {
+    gap: 20px;
+
+    &__btn {
+      height: 52px;
+      font-size: 16px;
+
+      &--outline,
+      &--primary {
+        height: 52px;
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  &__image {
+    width: 64px;
+    height: 48px;
+    background: #ffffff;
+    border: 0.261px solid #e3e3e3;
+    border-radius: 2.091px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    img, svg {
+      max-width: 45px;
+      max-height: 34px;
+    }
+  }
+
+  &__details {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: normal;
+    color: #000000;
+  }
+
+  &__description {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: normal;
+    color: #000000;
+  }
+}

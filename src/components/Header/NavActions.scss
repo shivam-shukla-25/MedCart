@@ -1,0 +1,240 @@
+.nav-actions {
+  position: absolute;
+  width: 393px;
+  height: 52px;
+  top: 6px;
+  left: 855px;
+  opacity: 1;
+
+  &__login {
+    position: absolute;
+    width: 87px;
+    height: 21px;
+    top: 16px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    background: #ffffff;
+  }
+
+  &__cart {
+    position: absolute;
+    width: 80px;
+    height: 21px;
+    top: 16px;
+    left: 103px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    background: #ffffff;
+  }
+
+  &__seller {
+    position: absolute;
+    width: 162px;
+    height: 21px;
+    top: 16px;
+    left: 199px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    background: #ffffff;
+  }
+
+  &__menu {
+    position: absolute;
+    width: 16px;
+    height: 52px;
+    top: 0;
+    left: 377px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    background: #ffffff;
+    border: none;
+    padding: 0;
+  }
+
+  &__icon {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+  }
+
+  &__label {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #000000;
+    white-space: nowrap;
+  }
+
+  &__seller-icon {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 27.2px;
+    line-height: 21px;
+    color: #60096a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__menu-dot {
+    width: 4px;
+    height: 4px;
+    background: #000000;
+    border-radius: 50%;
+  }
+
+  // Mobile - only show menu
+  @media (max-width: 767px) {
+    width: 40px;
+    height: 56px;
+    top: 0;
+    left: auto;
+    right: 16px;
+
+    &__login,
+    &__cart,
+    &__seller {
+      display: none;
+    }
+
+    &__menu {
+      position: relative;
+      left: 0;
+      height: 56px;
+    }
+  }
+
+  // Tablet
+  @media (min-width: 768px) and (max-width: 1023px) {
+    width: 200px;
+    height: 50px;
+    top: 5px;
+    left: auto;
+    right: 24px;
+
+    &__login {
+      top: 15px;
+      left: 0;
+    }
+
+    &__cart {
+      top: 15px;
+      left: 70px;
+    }
+
+    &__seller {
+      display: none;
+    }
+
+    &__menu {
+      height: 50px;
+      left: 150px;
+    }
+
+    &__label {
+      font-size: 12px;
+    }
+
+    &__icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  // Small laptop
+  @media (min-width: 1024px) and (max-width: 1439px) {
+    width: 320px;
+    height: 52px;
+    top: 6px;
+    left: 700px;
+
+    &__login {
+      top: 16px;
+    }
+
+    &__cart {
+      top: 16px;
+      left: 85px;
+    }
+
+    &__seller {
+      top: 16px;
+      left: 160px;
+    }
+
+    &__menu {
+      left: 300px;
+    }
+
+    &__label {
+      font-size: 13px;
+    }
+
+    &__icon {
+      width: 19px;
+      height: 19px;
+    }
+  }
+
+  // Desktop
+  @media (min-width: 1440px) and (max-width: 1919px) {
+    width: 360px;
+    left: 800px;
+
+    &__seller {
+      left: 185px;
+    }
+
+    &__menu {
+      left: 340px;
+    }
+  }
+
+  // Ultra-wide
+  @media (min-width: 2560px) {
+    width: 450px;
+    height: 60px;
+    top: 10px;
+    left: 1100px;
+
+    &__login {
+      top: 20px;
+    }
+
+    &__cart {
+      top: 20px;
+      left: 120px;
+    }
+
+    &__seller {
+      top: 20px;
+      left: 230px;
+    }
+
+    &__menu {
+      height: 60px;
+      left: 420px;
+    }
+
+    &__label {
+      font-size: 16px;
+    }
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
